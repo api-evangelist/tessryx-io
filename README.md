@@ -1,4 +1,4 @@
-# tessryx-io
+# Tessryx
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -65,4 +65,105 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 tessryx-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tessryx.io/
+
+**Areas:** Company
+
+## Tessryx on APIs.io
+
+Everything profiled for Tessryx is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tessryx-io/](https://apis.io/providers/tessryx-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Tessryx API](https://apis.io/apis/tessryx-io/tessryx-api/) — API for Tessryx platform providing routing, caching, and webhook features.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tessryx Domain Security](https://apis.io/security/tessryx-io/tessryx-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tessryx Plans Pricing](https://apis.io/plans/tessryx-io/tessryx-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tessryx Rate Limits](https://apis.io/rate-limits/tessryx-io/tessryx-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tessryx.io/)
+- [Documentation](https://docs.tessryx.com/)
+- [Getting started](https://docs.tessryx.com/getting-started)
+- [Pricing](https://tessryx.io/pricing)
+- [Terms of service](https://tessryx.io/terms)
+- [Privacy policy](https://tessryx.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 24.3** — emerging · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 42.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 17.1 |
+| Developer ergonomics | 31.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 20.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tessryx-io/](https://apis.io/providers/tessryx-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tessryx: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tessryx-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
