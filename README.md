@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tessryx-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Tessryx provides a platform for building AI‑augmented web applications. Users can create workspaces, connect large language model agents such as Claude or ChatGPT, and design schemas that generate editors, run histories, domains, and billing dashboards. The service emphasizes rapid prototyping, collaborative development, and seamless integration of AI agents into custom sites and apps, targeting developers and teams looking to leverage generative AI in production environments.
 
-**Areas:** Company
+**Areas:** AI · Platform · Development · Collaboration · Web
 
 ## Tessryx on APIs.io
 
 Everything profiled for Tessryx is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tessryx-io/](https://apis.io/providers/tessryx-io/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Tessryx API](https://apis.io/apis/tessryx-io/tessryx-api/) — API for Tessryx platform providing routing, caching, and webhook features.
 
 ### Published properties
 
@@ -92,49 +88,44 @@ Published plans, tiers and prices.
 
 - [Tessryx Plans Pricing](https://apis.io/plans/tessryx-io/tessryx-io-plans-pricing/)
 
-#### Rate limits (1)
-
-Published request limits.
-
-- [Tessryx Rate Limits](https://apis.io/rate-limits/tessryx-io/tessryx-io-rate-limits/)
-
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://tessryx.io/)
-- [Documentation](https://docs.tessryx.com/)
+- [Documentation](https://docs.tessryx.com)
 - [Getting started](https://docs.tessryx.com/getting-started)
-- [Pricing](https://tessryx.io/pricing)
+- [Pricing](https://tessryx.com/pricing)
+- [Blog](https://tessryx.com/blog)
 - [Terms of service](https://tessryx.io/terms)
 - [Privacy policy](https://tessryx.io/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 24.3** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 22.6** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 42.9 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 17.1 |
-| Developer ergonomics | 31.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 33.3 |
 | Access clarity | 59.1 |
 
-**Agent readiness 20.3** — agent-aware
+**Agent readiness 15.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | documented (partial credit) |
+| Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
@@ -148,11 +139,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tessryx-io/](https://apis.io/providers/tessryx-io/).
 
